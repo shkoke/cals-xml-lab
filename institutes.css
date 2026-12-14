@@ -1,0 +1,77 @@
+SAMGTU_INSTITUTES {
+    display: block;
+    background-color: #f0f5f9;
+    font-family: "Segoe UI", Arial, sans-serif;
+    padding: 14px 24px;
+    color: #1c2833;
+}
+
+SAMGTU_INSTITUTES::before {
+    content: "Факультеты и институты СамГТУ (Вариант 5)";
+    display: block;
+    font-size: 19px;
+    font-weight: bold;
+    color: #1b4f72;
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #0d7377;
+}
+
+INSTITUTE {
+    display: block;
+    background-color: #ffffff;
+    border: 1px solid #d5e1ea;
+    border-left: 5px solid #0d7377;
+    border-radius: 6px;
+    padding: 8px 14px;
+    margin-bottom: 8px;
+}
+
+INSTITUTE SHORT_NAME {
+    display: inline-block;
+    background-color: #0d7377;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 1px 7px;
+    border-radius: 4px;
+    margin-bottom: 4px;
+}
+
+NAME {
+    display: block;
+    font-size: 15px;
+    font-weight: bold;
+    color: #1b4f72;
+    margin-bottom: 4px;
+}
+
+DIRECTOR, BUILDING, DEPARTMENTS {
+    display: block;
+    font-size: 12.5px;
+    line-height: 1.35;
+    margin-left: 4px;
+    color: #2c3e50;
+}
+
+DIRECTOR::before {
+    content: "Руководитель: ";
+    font-weight: bold;
+    color: #566573;
+}
+
+BUILDING::before {
+    content: "Расположение: ";
+    font-weight: bold;
+    color: #566573;
+}
+
+DEPARTMENTS::before {
+    content: "Подразделения: ";
+    font-weight: bold;
+    color: #566573;
+}
+
+INTERNAL_CODE {
+    display: none;
+}

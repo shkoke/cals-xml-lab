@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="institutes.css"?>
+<!-- Вариант 5: Список факультетов и институтов СамГТУ -->
+<SAMGTU_INSTITUTES>
+    <INSTITUTE>
+        <NAME>Институт автоматики и информационных технологий</NAME>
+        <SHORT_NAME>ИАИТ</SHORT_NAME>
+        <DIRECTOR>Губанов Николай Геннадьевич</DIRECTOR>
+        <BUILDING>Корпус №8 (ул. Молодогвардейская, 244)</BUILDING>
+        <DEPARTMENTS>Кафедры: ИИТ, АУТС, ВТ, ПМиИ, ИБ</DEPARTMENTS>
+        <INTERNAL_CODE>CODE-IAIT-01</INTERNAL_CODE>
+    </INSTITUTE>
+    <INSTITUTE>
+        <NAME>Институт нефтегазовых технологий</NAME>
+        <SHORT_NAME>ИНГТ</SHORT_NAME>
+        <DIRECTOR>Коновалов Владимир Викторович</DIRECTOR>
+        <BUILDING>Главный корпус (ул. Первомайская, 18)</BUILDING>
+        <DEPARTMENTS>Кафедры: БНГС, РЭНГМ, ТХНГ, ГГ</DEPARTMENTS>
+        <INTERNAL_CODE>CODE-INGT-02</INTERNAL_CODE>
+    </INSTITUTE>
+    <INSTITUTE>
+        <NAME>Электротехнический факультет</NAME>
+        <SHORT_NAME>ЭТФ</SHORT_NAME>
+        <DIRECTOR>Ведерников Александр Сергеевич</DIRECTOR>
+        <BUILDING>Корпус №6 (ул. Первомайская, 1)</BUILDING>
+        <DEPARTMENTS>Кафедры: ЭСиЭ, АЭП, ЭС, ТОЭ</DEPARTMENTS>
+        <INTERNAL_CODE>CODE-ETF-03</INTERNAL_CODE>
+    </INSTITUTE>
+    <INSTITUTE>
+        <NAME>Факультет машиностроения, металлургии и транспорта</NAME>
+        <SHORT_NAME>ФММТ</SHORT_NAME>
+        <DIRECTOR>Деморецкий Дмитрий Анатольевич</DIRECTOR>
+        <BUILDING>Корпус №1 (ул. Галактионовская, 141)</BUILDING>
+        <DEPARTMENTS>Кафедры: ТМС, МиТМ, МиТД, ТТ</DEPARTMENTS>
+        <INTERNAL_CODE>CODE-FMMT-04</INTERNAL_CODE>
+    </INSTITUTE>
+    <INSTITUTE>
+        <NAME>Химико-технологический факультет</NAME>
+        <SHORT_NAME>ХТФ</SHORT_NAME>
+        <DIRECTOR>Леонтьева Светлана Валерьевна</DIRECTOR>
+        <BUILDING>Корпус №7 (ул. Куйбышева, 153)</BUILDING>
+        <DEPARTMENTS>Кафедры: ХТОСА, ОиНХ, ХТПиНГ</DEPARTMENTS>
+        <INTERNAL_CODE>CODE-HTF-05</INTERNAL_CODE>
+    </INSTITUTE>
+    <INSTITUTE>
+        <NAME>Теплоэнергетический факультет</NAME>
+        <SHORT_NAME>ТЭФ</SHORT_NAME>
+        <DIRECTOR>Кудинов Анатолий Александрович</DIRECTOR>
+        <BUILDING>Корпус №5 (ул. Первомайская, 18)</BUILDING>
+        <DEPARTMENTS>Кафедры: ТЭС, ПТЭ, ТГиВ</DEPARTMENTS>
+        <INTERNAL_CODE>CODE-TEF-06</INTERNAL_CODE>
+    </INSTITUTE>
+    <INSTITUTE>
+        <NAME>Институт инженерно-экономического и гуманитарного образования</NAME>
+        <SHORT_NAME>ИИЭГО</SHORT_NAME>
+        <DIRECTOR>Косякова Инесса Вячеславовна</DIRECTOR>
+        <BUILDING>Корпус №12 (ул. Молодогвардейская, 194)</BUILDING>
+        <DEPARTMENTS>Кафедры: ЭиУО, НЭиЦР, Психология</DEPARTMENTS>
+        <INTERNAL_CODE>CODE-IIEGO-07</INTERNAL_CODE>
+    </INSTITUTE>
+</SAMGTU_INSTITUTES>
